@@ -13,6 +13,7 @@ Not available
 ## Available Solutions
 
 - [GNU G++20 (64)](./solution.cpp)
+- [Python 3.11](./solution.py)
 
 ## Submissions
 
@@ -24,6 +25,10 @@ No submission information available yet.
     {
       "name": "GNU G++20 (64)",
       "extension": "cpp"
+    },
+    {
+      "name": "Python 3.11",
+      "extension": "py"
     }
   ],
   "submissions": []
