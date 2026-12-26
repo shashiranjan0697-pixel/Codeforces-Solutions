@@ -1,2 +1,5 @@
-w = int(input())
-print('YES' if w > 2 and w % 2 == 0 else 'NO')
+n = int(input())
+if n > 2 and n % 2 == 0:
+    print('YES')
+else:
+    print('NO')
