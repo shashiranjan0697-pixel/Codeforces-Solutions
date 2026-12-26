@@ -12,49 +12,21 @@ https://codeforces.com/problemset/problem/4/A
 
 ## Problem Statement
 
-One hot summer day Pete and his friend Billy decided to buy a watermelon. They chose the biggest and the ripest one.
+Problem statement not available.
 
 ## Sample Test Cases
 
-
-### Sample 1
-
-**Input:**
-
-```text
-8
-```
-
-**Output:**
-
-```text
-YES
-```
-
-
-### Sample 2
-
-**Input:**
-
-```text
-3
-```
-
-**Output:**
-
-```text
-NO
-```
-
+Sample test cases not available.
 
 ## Available Solutions
 
 - [GNU G++20 (64)](./solution.cpp)
-- [Python 3.11](./solution.py)
+- [Python 3](./solution.py)
 
 ## Submissions
 
 - [Submission 123456789](https://codeforces.com/contest/4/submission/123456789)
+- [Submission 999999001](https://codeforces.com/contest/4/submission/999999001)
 
 <!-- CODEFORCES_SYNC_METADATA_START -->
 {
@@ -64,7 +36,7 @@ NO
       "extension": "cpp"
     },
     {
-      "name": "Python 3.11",
+      "name": "Python 3",
       "extension": "py"
     }
   ],
@@ -72,6 +44,10 @@ NO
     {
       "submissionId": 123456789,
       "url": "https://codeforces.com/contest/4/submission/123456789"
+    },
+    {
+      "submissionId": 999999001,
+      "url": "https://codeforces.com/contest/4/submission/999999001"
     }
   ]
 }
