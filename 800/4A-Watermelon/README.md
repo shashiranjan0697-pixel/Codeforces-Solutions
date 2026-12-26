@@ -4,11 +4,48 @@
 |---|---|
 | Problem ID | 4A |
 | Rating | 800 |
-| Contest ID | Not available |
+| Contest ID | 4 |
 
 ## Problem Link
 
-Not available
+https://codeforces.com/problemset/problem/4/A
+
+## Problem Statement
+
+One hot summer day Pete and his friend Billy decided to buy a watermelon. They chose the biggest and the ripest one.
+
+## Sample Test Cases
+
+
+### Sample 1
+
+**Input:**
+
+```text
+8
+```
+
+**Output:**
+
+```text
+YES
+```
+
+
+### Sample 2
+
+**Input:**
+
+```text
+3
+```
+
+**Output:**
+
+```text
+NO
+```
+
 
 ## Available Solutions
 
@@ -17,7 +54,7 @@ Not available
 
 ## Submissions
 
-No submission information available yet.
+- [Submission 123456789](https://codeforces.com/contest/4/submission/123456789)
 
 <!-- CODEFORCES_SYNC_METADATA_START -->
 {
@@ -31,6 +68,11 @@ No submission information available yet.
       "extension": "py"
     }
   ],
-  "submissions": []
+  "submissions": [
+    {
+      "submissionId": 123456789,
+      "url": "https://codeforces.com/contest/4/submission/123456789"
+    }
+  ]
 }
 <!-- CODEFORCES_SYNC_METADATA_END -->
