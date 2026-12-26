@@ -11,14 +11,13 @@ int main(){
 
     int count = 0;
 
-    for(int i=0;i<n;i++){
-        for(int j=0;j<n;j++){
-            if(i==j) continue;
+    for(int i=0;i<n-1;i++){
+        for(int j=i+1;j<n;j++){
             if(abs(arr[i]-arr[j]) <= d) count++;
         }
     }
 
-    cout<<count;
+    cout<<count*2;
 
 return 0;
 }
