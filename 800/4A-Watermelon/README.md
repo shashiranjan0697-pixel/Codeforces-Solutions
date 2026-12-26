@@ -27,6 +27,7 @@ Sample test cases not available.
 
 - [Submission 123456789](https://codeforces.com/contest/4/submission/123456789)
 - [Submission 999999001](https://codeforces.com/contest/4/submission/999999001)
+- [Submission 999999002](https://codeforces.com/contest/4/submission/999999002)
 
 <!-- CODEFORCES_SYNC_METADATA_START -->
 {
@@ -48,6 +49,10 @@ Sample test cases not available.
     {
       "submissionId": 999999001,
       "url": "https://codeforces.com/contest/4/submission/999999001"
+    },
+    {
+      "submissionId": 999999002,
+      "url": "https://codeforces.com/contest/4/submission/999999002"
     }
   ]
 }
